@@ -1,0 +1,305 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0d0d0d;
+  color: #ffffff;
+  
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  width: 100%;
+  overflow-x: hidden;
+}
+
+
+.header {
+  width: 100%;
+  max-width: 1200px;
+  background-color:#444;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+  
+}
+
+.logo {
+  height: 60px;
+  width: 60px;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 35px;
+}
+
+.menu li a {
+  color: #cccccc;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.2s;
+}
+
+.menu li a:hover {
+  color: white;
+}
+
+
+.main {
+  width: 100%;
+  max-width: 1000px;
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  text-align: center;
+  padding: 0 20px;
+}
+
+
+.profil {
+  margin-top: 40px;
+  margin-bottom: 30px;
+}
+
+.avatar {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.h1 {
+  font-size: 56px;
+  font-weight: 800;
+  line-height: 1.15;
+  margin-bottom: 25px;
+  letter-spacing: -1px;
+}
+
+.span {
+  color:#e26838;
+}
+
+.p {
+  color: #8c8c8c;
+  font-size: 15px;
+  max-width: 640px;
+  margin: 0 auto 35px auto;
+}
+
+.button {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 60px;
+  
+}
+
+.button button {
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.button button a {
+  text-decoration: none;
+  padding: 14px 28px;
+  display: inline-block;
+}
+
+.btn-light {
+  border: none;
+  background-color: white;
+}
+
+.btn-light a {
+  color: black;
+}
+
+.btn-dark {
+  border: 1px solid #444;
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.btn-dark a {
+  color: white;
+}
+
+.exp {
+  color: #666666;
+  font-size: 18px;
+  margin-bottom: 25px;
+  font-weight: 600; 
+}
+
+.languages {
+  display: flex;
+  flex-direction: row;
+  gap: 35px;
+  margin-bottom: 80px;
+}
+
+.langimg {
+  width: 30px;
+  height: 30px;
+}
+
+
+.projects {
+  color: #e26838;
+  margin-bottom: 20px;
+}
+
+.projectimg {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  width: 50%;
+  margin-bottom: 40px;
+}
+
+.experience-title {
+  color: #3b76f6;
+  margin-top: 60px;
+  margin-bottom: 30px;
+}
+
+
+.project-footer {
+  padding: 16px 20px;
+  background-color: #1c1c1e;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.project-footer div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.visit-label {
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #8c8c8c;
+}
+
+.visit-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: white;
+}
+
+.project-footer a {
+  color: #8c8c8c;
+  font-size: 18px;
+  text-decoration: none;
+}
+
+
+.experience {
+  width: 100%;
+  max-width: 760px;
+  text-align: left;
+  margin-bottom: 80px;
+}
+
+.job {
+  margin-bottom: 40px;
+}
+
+.job-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.job-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.company-icon {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.job-left strong {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.dates {
+  font-size: 13px;
+  color: #555555;
+}
+
+.job p {
+  font-size: 14px;
+  color: #8c8c8c;
+  line-height: 1.6;
+  padding-left: 46px; 
+}
+
+
+.contact {
+  width: 100%;
+  max-width: 760px;
+  text-align: left;
+  padding-top: 60px;
+  margin-bottom: 60px;
+  border-top: 1px solid #1a1a1a;
+  background-color:#1c1c1e;
+}
+
+.contact h3 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.contact p {
+  font-size: 14px;
+  color: #8c8c8c;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.contact .email {
+  font-size: 14px;
+  color: #ffffff;
+  margin-bottom: 30px;
+}
+
+.social-links {
+  display: flex;
+  gap: 20px;
+}
+
+.social-links a {
+  color: #8c8c8c;
+  text-decoration: none;
+  font-size: 20px;
+  transition: color 0.2s;
+}
+
+.social-links a:hover {
+  color: white;
+}
